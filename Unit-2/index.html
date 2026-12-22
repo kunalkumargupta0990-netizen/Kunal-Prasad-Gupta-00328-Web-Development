@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>College Tech Fest Registration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="form-card">
+    <h1>College Tech Fest 2027</h1>
+    <p class="intro">Register to participate in our college technology and innovation event.</p>
+
+    <form action="#" method="post">
+      <label for="name">Participant Name</label>
+      <input id="name" name="participant_name" type="text" placeholder="Enter your full name" required>
+
+      <label for="email">Email Address</label>
+      <input id="email" name="email" type="email" placeholder="name@example.com" required>
+
+      <label for="phone">Phone Number</label>
+      <input id="phone" name="phone" type="tel" inputmode="numeric"
+             pattern="[0-9]{10}" minlength="10" maxlength="10"
+             placeholder="10-digit mobile number" required>
+
+      <label for="dob">Date of Birth</label>
+      <input id="dob" name="date_of_birth" type="date" required>
+
+      <fieldset>
+        <legend>Choose Event Category</legend>
+        <label class="choice"><input type="radio" name="category" value="Web Development" required> Web Development</label>
+        <label class="choice"><input type="radio" name="category" value="Coding"> Coding</label>
+        <label class="choice"><input type="radio" name="category" value="Project Exhibition"> Project Exhibition</label>
+      </fieldset>
+
+      <label class="terms"><input type="checkbox" name="terms" required> I accept the event terms and conditions.</label>
+
+      <div class="actions">
+        <button type="submit">Submit Registration</button>
+        <button type="reset" class="reset">Reset</button>
+      </div>
+    </form>
+    <p class="footnote">Demo form for practical work. It does not send information to a server.</p>
+  </main>
+</body>
+</html>

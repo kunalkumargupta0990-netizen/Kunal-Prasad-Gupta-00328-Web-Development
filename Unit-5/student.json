@@ -1,0 +1,18 @@
+{
+  "name": "Kunal Prasad Gupta",
+  "course": "B.Tech - Computer Science and Engineering",
+  "education": [
+    {
+      "level": "10th",
+      "institution": "Giriwar High School"
+    },
+    {
+      "level": "12th",
+      "institution": "Govt. Giriwar Inter College, Daltonganj"
+    }
+  ],
+  "interests": [
+    "Programming",
+    "Web Development"
+  ]
+}
